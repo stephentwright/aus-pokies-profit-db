@@ -10,6 +10,7 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 # URLs to download (update with your actual URLs)
 URLS = [
     # grab the licence premises twice yearly reports
+    "https://www.nsw.gov.au/sites/default/files/noindex/2025-12/premises-list-dec-2025.xlsx"
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-08/premises-list-jul-2025.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-01/premises-list-Jan-2025%20L%26G.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-01/premises-list-Jul-2024.xlsx",

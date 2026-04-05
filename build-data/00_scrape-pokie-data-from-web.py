@@ -12,6 +12,8 @@ URLS = [
     # Updated Reports for Clubs
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/clubs-gaming-machine-quarterly-report-by-lga-feb-2025.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-08/clubs-gaming-machine-quarterly-report-by-lga-may-2025.xlsx",
+    "https://www.nsw.gov.au/sites/default/files/noindex/2025-11/clubs-gaming-machine-quarterly-report-by-lga-aug-2025.xlsx",
+    "https://www.nsw.gov.au/sites/default/files/noindex/2026-03/clubs-gaming-machine-quarterly-report-by-lga-nov-2025.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/clubs-gaming-machine-quarterly-report-by-lga-feb-2024.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/clubs-gaming-machine-quarterly-report-by-lga-may-2024.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/clubs-gaming-machine-quarterly-report-by-lga-aug-2024.xlsx",
@@ -19,6 +21,8 @@ URLS = [
     # Updated Reports for Hotels
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/hotels-gaming-machine-quarterly-report-by-lga-mar-2025.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-08/hotels-gaming-machine-quarterly-report-by-lga-jun-2025_0.xlsx",
+    "https://www.nsw.gov.au/sites/default/files/noindex/2025-11/hotels-gaming-machine-quarterly-report-by-lga-sep-2025.xlsx",
+    "https://www.nsw.gov.au/sites/default/files/noindex/2026-03/hotels-gaming-machine-quarterly-report-by-lga-dec-2025.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/hotels-gaming-machine-quarterly-report-by-lga-mar-2024.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/hotels-gaming-machine-quarterly-report-by-lga-jun-2024.xlsx",
     "https://www.nsw.gov.au/sites/default/files/noindex/2025-07/hotels-gaming-machine-quarterly-report-by-lga-sep-2024.xlsx",
